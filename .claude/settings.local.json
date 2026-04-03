@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where cl:*)",
+      "Bash(where g++)",
+      "Bash(where mingw32-g++)",
+      "Bash(where x86_64-w64-mingw32-g++)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files \\(x86\\)/Microsoft Visual Studio/**)",
+      "Read(//c//**)",
+      "Bash(cmd:*)",
+      "Bash(C:/Program Files \\(x86\\)/Microsoft Visual Studio/2019/BuildTools/VC/Tools/MSVC/14.29.30133/bin/Hostx64/x64/cl.exe:*)",
+      "Bash(powershell:*)"
+    ]
+  }
+}
